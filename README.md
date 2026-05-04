@@ -1,8 +1,8 @@
 ## Arch Recipes
 
 **Media**
-Studio:
+- Studio:
 
 **Pentesting & Digital Forensics:**
-Hack: BlackArch
-Defend:
+- Hack: BlackArch
+- Defend:
